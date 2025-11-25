@@ -14,13 +14,13 @@ public:
         SetDimension(value1, value1);
     }
 
-    void SetDimension( double value1,  double value2)
+    void SetDimension(double value1, double value2)
     {
         m_value1 = value1;
         m_value2 = value2;
     }
 
-    void ShowArea() 
+    virtual void ShowArea()
     {
     }
 
@@ -32,13 +32,13 @@ public:
         cin >> m_value2;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Dimension 1: " << m_value1 << endl;
         cout << "Dimension 2: " << m_value2 << endl;
     }
 
-    void show()  {
+    void show() {
         print();
         ShowArea();
         cout << "------------------------" << endl;
@@ -58,12 +58,12 @@ public:
         m_value2 = m_value1;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Radius: " << m_value1 << endl;
     }
 
-    void ShowArea() 
+    void ShowArea()
     {
         cout << "Area of circle: " << 3.14159 * m_value1 * m_value1 << endl;
     }
@@ -83,13 +83,13 @@ public:
         cin >> m_value2;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Length: " << m_value1 << endl;
         cout << "Width: " << m_value2 << endl;
     }
 
-    void ShowArea() 
+    void ShowArea()
     {
         cout << "Area of rectangle: " << m_value1 * m_value2 << endl;
     }
@@ -109,13 +109,13 @@ public:
         cin >> m_value2;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Base: " << m_value1 << endl;
         cout << "Height: " << m_value2 << endl;
     }
 
-    void ShowArea() 
+    void ShowArea()
     {
         cout << "Area of triangle: " << 0.5 * m_value1 * m_value2 << endl;
     }
@@ -134,12 +134,12 @@ public:
         m_value2 = m_value1;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Side: " << m_value1 << endl;
     }
 
-    void ShowArea() 
+    void ShowArea()
     {
         cout << "Area of square: " << m_value1 * m_value1 << endl;
     }
@@ -159,13 +159,13 @@ public:
         cin >> m_value2;
     }
 
-    void print()  {
+    void print() {
         cout << "Figure: " << m_name << endl;
         cout << "Diagonal 1: " << m_value1 << endl;
         cout << "Diagonal 2: " << m_value2 << endl;
     }
 
-    void ShowArea() 
+    void ShowArea()
     {
         cout << "Area of rhombus: " << (m_value1 * m_value2) / 2 << endl;
     }
@@ -291,4 +291,6 @@ int main()
         }
 
     } while (choice != 7);
+
+    delete figure;
 }
